@@ -65,6 +65,10 @@ header .wrap{height:84px;gap:18px}header nav a{margin:0 0 0 20px;font-size:.95re
 #pd{width:min(860px,94vw);max-height:90vh;background:#fff;color:var(--ink);border-radius:12px;padding:0}#pd[open]{display:grid;grid-template-columns:1fr 1fr}#pd>img{width:100%;height:100%;max-height:90vh;object-fit:cover}#pd>div{padding:28px;overflow:auto;max-height:90vh}#pd .ds p{margin:10px 0}#pd .pr{font-weight:600;color:var(--leaf)}#pd .x{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;font-size:1.4rem;cursor:pointer;box-shadow:0 2px 8px #0004}
 @media(max-width:1100px){header .wrap{flex-wrap:wrap;height:auto;padding-top:8px}header nav{order:3;width:100%;overflow-x:auto;display:flex;padding:6px 0 8px}header nav a:not(.btn){display:block;margin:0 18px 0 0}.hero{margin-top:114px}}
 @media(max-width:860px){.cats,.prods{grid-template-columns:1fr 1fr}.cats a{height:260px}#pd[open]{display:block;overflow:auto}#pd>img{height:260px}#pd>div{max-height:none}}
+.fc{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}footer h4{color:#fff;font:600 1.15rem Fraunces,serif;margin-bottom:10px}.fc a,.fc span{display:block;text-decoration:none;margin-bottom:6px;overflow-wrap:anywhere}.fc a:hover{text-decoration:underline}.fc img{width:180px;height:auto;margin-top:6px}.cp{border-top:1px solid #ffffff26;margin-top:28px;padding-top:20px}
+#map{min-height:420px;border-radius:14px;background:var(--stone);display:grid;place-items:center;overflow:hidden}#map iframe{height:100%}
+#ck{position:fixed;left:14px;bottom:14px;z-index:50;max-width:380px;background:#fff;color:var(--ink);padding:16px;border-radius:12px;box-shadow:0 6px 24px #0004;font-size:.9rem}#ck:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:10px}#ck p{grid-column:1/-1}#ck button{font:600 .95rem Figtree,sans-serif;padding:10px;border-radius:30px;border:1px solid var(--leaf);background:#fff;color:var(--ink);cursor:pointer}
+@media(max-width:860px){.fc{grid-template-columns:1fr 1fr}#ck{right:14px;bottom:84px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header class="s"><div class="wrap"><a class="logo" href="#top" aria-label="Roze Garden"><span class="em" style="background-image:url('https://rozegarden.ro/wp-content/uploads/2021/09/logo.png')"></span><span class="nm"><b>ROZE</b><b>GARDEN</b><small>pepinieră · Focșani</small></span></a>
@@ -82,8 +86,14 @@ header .wrap{height:84px;gap:18px}header nav a{margin:0 0 0 20px;font-size:.95re
 <section id="contact"><div class="wrap two"><div><h2>Solicitați o ofertă personalizată</h2><p>Sunați la <a href="tel:+40766794723">0766 794 723</a> sau <a href="tel:+40766794560">0766 794 560</a>, ori trimiteți mesajul pe WhatsApp.</p>
 <form><input name="n" placeholder="Numele dumneavoastră" aria-label="Nume" required><select name="s" aria-label="Serviciu"><option>Plante</option><option>Ghivece</option><option>Gazon și irigații</option><option>Amenajare</option></select><textarea name="m" rows="4" placeholder="Localitatea, suprafața și ce vă doriți" aria-label="Mesaj"></textarea><button class="btn">Trimite pe WhatsApp</button></form>
 <p style="margin-top:22px">DN23 Focșani–Galați, spre Mândrești, după Diacarn<br><a href="mailto:gardengreen@yahoo.com">gardengreen@yahoo.com</a></p></div>
-<iframe title="Hartă Roze Garden" loading="lazy" src="https://www.google.com/maps?q=Roze+Garden+Focsani&output=embed"></iframe></div></section>
-<footer><div class="wrap">ROZE GARDEN SRL, CUI RO35680333, J39/134/2016<br>Demo de design realizat de webdesign.vale</div></footer>
+<div id="map"><button class="btn" type="button">Afișează harta Google</button></div></div></section>
+<footer><div class="wrap"><div class="fc">
+<div><h4>Contact</h4><a href="tel:+40766794723">0766 794 723</a><a href="tel:+40766794560">0766 794 560</a><a href="mailto:gardengreen@yahoo.com">gardengreen@yahoo.com</a><span>DN23 Focșani–Galați (spre Mândrești, după Diacarn)</span></div>
+<div><h4>Linkuri utile</h4><a href="https://rozegarden.ro/termeni-si-conditii/">Termeni și condiții</a><a href="https://rozegarden.ro/politica-de-confidentialitate/">Politica de confidențialitate</a><a href="https://rozegarden.ro/politica-cookie/">Politica de cookie-uri</a><a href="#" id="ck-open">Setări cookie</a></div>
+<div><h4>Pentru clienți</h4><a href="https://rozegarden.ro/politica-de-livrare/">Politica de livrare</a><a href="https://rozegarden.ro/politica-de-retur/">Politica de retur</a><a href="https://anpc.gov.ro">ANPC</a><a href="https://reclamatiisal.anpc.ro"><img src="https://rozegarden.ro/wp-content/plugins/vso-consent/assets/badges/SAL-250x50.webp" alt="ANPC: soluționarea alternativă a litigiilor" width="180" height="36" loading="lazy"></a></div>
+<div><h4>Date fiscale</h4><span>ROZE GARDEN SRL</span><span>CUI: RO35680333</span><span>Nr. reg. com.: J39/134/2016</span><a href="https://www.facebook.com/amenajarifocsani/">Facebook</a><a href="https://www.instagram.com/roze_garden_green_focsani/">Instagram</a><a href="https://wa.me/40766794723">WhatsApp</a></div>
+</div><p class="cp">© Toate drepturile rezervate, Roze Garden. Website realizat de <a href="https://webdesignvale.com">webdesign.vale</a></p></div></footer>
+<div id="ck" hidden><p>Folosim cookie-uri necesare. Harta Google se încarcă doar cu acordul dumneavoastră. <a href="https://rozegarden.ro/politica-cookie/">Detalii</a></p><button data-v="0">Refuz</button><button data-v="1">Accept</button></div>
 <div class="bar"><a class="btn" href="tel:+40766794723">Sună</a><a class="btn w" href="https://wa.me/40766794723">WhatsApp</a></div>
 <dialog id="lb"><img alt=""></dialog><dialog id="pd"><button class="x" aria-label="Închide">×</button><img alt=""><div><h3></h3><p class="pr"></p><div class="ds"></div><a class="btn" href="#contact">Cere preț</a></div></dialog>
 <script>
@@ -120,5 +130,14 @@ $('#q').oninput=e=>{q=e.target.value.trim().toLowerCase();n=12;draw()};$('#more'
 const pd=$('#pd');pd.querySelector('.x').onclick=()=>pd.close();pd.onclick=e=>{if(e.target===pd)pd.close()};
 (async()=>{try{let page=1,max=1;do{const r=await fetch(API+page,{referrerPolicy:'no-referrer'});if(!r.ok)throw 0;max=+r.headers.get('X-WP-TotalPages')||1;all.push(...await r.json())}while(++page<=max);$('#nr').textContent=all.length+' de produse';draw()}
 catch(e){$('#st').innerHTML='Catalogul nu s-a putut încărca. <a href="https://rozegarden.ro/catalog/">Vedeți-l pe rozegarden.ro</a>.'}})()})();
+</script>
+<script>
+(()=>{const b=document.getElementById('ck'),m=document.getElementById('map');
+const load=()=>{const f=document.createElement('iframe');f.title='Hartă Roze Garden';f.src='https://www.google.com/maps?q=Roze-Garden+Green+Plante+si+Flori+Focsani&output=embed';m.replaceChildren(f)};
+let v=null;try{v=localStorage.getItem('ck')}catch(e){}
+if(v==='1')load();else if(v!=='0')b.hidden=false;
+m.querySelector('button').onclick=load;
+b.querySelectorAll('button').forEach(x=>x.onclick=()=>{try{localStorage.setItem('ck',x.dataset.v)}catch(e){}b.hidden=true;if(x.dataset.v==='1')load();else if(m.querySelector('iframe'))location.reload()});
+document.getElementById('ck-open').onclick=e=>{e.preventDefault();b.hidden=false}})();
 </script>
 </body></html>
