@@ -53,9 +53,6 @@ footer{background:var(--ink);color:#cfdccf;padding:40px 0 48px;font-size:.92rem}
 @media(max-width:860px){.facts{grid-template-columns:1fr}.facts div,.facts div:first-child,.facts div:last-child{border-radius:0;border:0;border-bottom:1px solid var(--stone)}.serv article:nth-child(2){margin-top:0}.th button{width:25%}.th span{display:none}.band{background-attachment:scroll;padding:90px 0}nav a:not(.btn){display:none}.serv,.two{grid-template-columns:1fr}.tags,.grid{grid-template-columns:1fr 1fr}.grid{grid-auto-rows:170px}
 ol{grid-template-columns:1fr;gap:22px}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:30;padding:10px;background:var(--paper);box-shadow:0 -2px 14px #0002}.bar .btn{text-align:center}.bar .w{background:var(--leaf)}footer{padding-bottom:110px}}
-.pal{position:fixed;left:14px;bottom:14px;z-index:40;display:flex;gap:8px;align-items:center;background:#fff;color:#222;padding:8px 12px;border-radius:40px;box-shadow:0 4px 18px #0004;font-size:.85rem}
-.pal button{width:28px;height:28px;border-radius:50%;border:2px solid #fff;cursor:pointer;box-shadow:0 0 0 1px #bbb}.pal button[aria-pressed=true]{box-shadow:0 0 0 3px #222}
-@media(max-width:860px){.pal{bottom:84px}}
 .serv figure{border-radius:6px;aspect-ratio:1}.serv article:nth-child(2){margin-top:0}
 header .wrap{height:84px;gap:18px}header nav a{margin:0 0 0 20px;font-size:.95rem;white-space:nowrap}
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex:none}.em{width:58px;height:58px;background:left center/auto 58px no-repeat}
@@ -99,16 +96,6 @@ const go=i=>{c=i;S.forEach((x,n)=>x.classList.toggle('on',n===i));B.forEach((x,n
 B.forEach((b,i)=>b.onclick=()=>go(i));go(0);
 
 $('form').onsubmit=e=>{e.preventDefault();const v=new FormData(e.target);const u='https://wa.me/40766794723?text='+encodeURIComponent(`Bună ziua, sunt ${v.get('n')}. ${v.get('s')}. ${v.get('m')}`);if(!open(u,'_blank'))location.href=u};
-</script>
-<div class="pal"><span></span></div>
-<script>
-const P=[['Verde Roze','#10261a','#1f7a3d','#16331f','#f7f9f4','#e6ebe1','#d3262e'],
-['Toscana','#2b1a14','#8a4b2a','#46221a','#fbf7f1','#efe4d6','#a3241f'],
-['Noapte','#0c1c30','#1f5f8b','#0e2741','#f5f7fa','#e4eaf1','#9a6a12'],
-['Măslin','#23261c','#66732f','#2d3122','#f4f3ee','#e5e3d8','#b4531f']];
-const box=document.querySelector('.pal'),lab=box.firstChild;
-const set=i=>{['ink','leaf','moss','paper','stone','red'].forEach((k,j)=>document.documentElement.style.setProperty('--'+k,P[i][j+1]));lab.textContent=P[i][0];box.querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i))};
-P.forEach((p,i)=>{const b=document.createElement('button');b.style.background=`linear-gradient(135deg,${p[3]} 55%,${p[6]} 55%)`;b.title=p[0];b.setAttribute('aria-label','Culori '+p[0]);b.onclick=()=>set(i);box.append(b)});set(0);
 </script>
 <script>
 (()=>{const API='https://rozegarden.ro/wp-json/wc/store/v1/products?per_page=100&page=';
