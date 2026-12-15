@@ -146,7 +146,29 @@ body #clienti li{padding:2px 0!important;font-size:.9rem!important;line-height:1
 @media(max-width:700px){.cp{flex-direction:column;align-items:flex-start}}
 </style><style>header nav a:not(.btn){font-size:1.05rem!important}
 @media(min-width:1101px) and (max-width:1300px){header nav a:not(.btn){font-size:.98rem!important}header nav a{margin-left:14px}}
-@media(max-width:700px){header nav a:not(.btn){font-size:1.08rem!important}}</style><style>.nurs{background:linear-gradient(180deg,var(--navy) 0%,var(--navy) 35%,var(--moss) 100%)!important}</style></head><body>
+@media(max-width:700px){header nav a:not(.btn){font-size:1.08rem!important}}</style><style>.nurs{background:linear-gradient(180deg,var(--navy) 0%,var(--navy) 35%,var(--moss) 100%)!important}</style><style>
+:root{--wh:56px}
+.nurs::before,.nurs::after,#pepiniera::before,#pepiniera::after,#clienti::before,#clienti::after{height:var(--wh)!important}
+.nurs::before,#pepiniera::before,#clienti::before{top:calc(-1 * var(--wh) + 1px)!important}
+.nurs::after,#pepiniera::after,#clienti::after{bottom:calc(-1 * var(--wh) + 1px)!important}
+body h2{font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:12px}
+body #clienti h2{font-size:clamp(1.3rem,2.2vw,1.7rem)!important;margin-bottom:0}
+body #poveste h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:6px}
+body .band h2{margin-bottom:20px}
+body #servicii{padding-top:24px;padding-bottom:56px}
+body #catalog,body #pepiniera{padding-block:34px}
+body #lucrari{padding-block:56px}
+body #poveste{padding-block:56px}
+body .band{padding-block:56px}
+body #contact{padding-block:36px}
+body .mq{margin-top:28px;padding-block:14px}
+@media(max-width:700px){:root{--wh:34px}
+body #servicii{padding-top:20px;padding-bottom:44px}
+body #catalog,body #pepiniera{padding-block:28px}
+body #lucrari,body #poveste,body .band{padding-block:44px}
+body #contact{padding-block:30px}
+body h2{margin-bottom:10px}}
+</style></head><body>
 <header class="s"><div class="wrap"><a class="logo" href="#top" aria-label="Roze Garden – Peisagistică și Garden Plants"><img src="img/emblema.png?v=3" alt="" width="80" height="80"><span class="lt"><b>ROZE GARDEN</b><small>peisagistică &amp; garden plants</small></span></a>
 <nav><a href="#catalog" data-c="94">Arbori</a><a href="#catalog" data-c="51">Arbuști</a><a href="#catalog" data-c="45">Conifere</a><a href="#catalog" data-c="155">Toate plantele</a><a href="#catalog" data-c="158">Ghivece</a><a href="#catalog" data-c="170">Irigații</a><a href="#pepiniera">Pepiniera</a><a href="#poveste">Povestea noastră</a><a href="https://wa.me/40766794723" target="_blank" rel="noopener">Contact</a></nav><a class="btn" href="#contact">Solicitați o ofertă</a></div></header>
 <div class="hero" id="top"><div class="sl on" style="--bg:url(img/hero-1-t.webp)"><img src="img/hero-1.webp" fetchpriority="high" alt="Pepiniera Roze Garden văzută din dronă, cu rânduri de plante ornamentale lângă Focșani"></div><div class="sl" style="--bg:url(img/hero-2-t.webp)"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/hero-2.webp" alt="Rânduri de photinia roșie, arbori pe tulpină și conifere în pepiniera Roze Garden" loading="lazy"></div><div class="sl" style="--bg:url(img/hero-3-t.webp)"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/hero-3.webp" alt="Grădină cu piscină, gazon și plante decorative amenajată de Roze Garden" loading="lazy"></div><div class="sl" style="--bg:url(img/hero-4-t.webp)"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/hero-4.webp" alt="Grădină amenajată cu alee din dale de piatră și zonă de relaxare, vedere de sus" loading="lazy"></div><div class="wrap"><div class="hc"><h1>Plante pentru grădina dumneavoastră</h1><a class="btn" href="#catalog">Vedeți plantele</a><a class="btn ghost" href="#contact">Solicitați o ofertă</a></div><div class="th"><button aria-label="Grădină amenajată"><img src="img/hero-1-t.webp" alt="" loading="lazy"><span>Plante la pepinieră</span></button><button aria-label="Grădină amenajată"><img src="img/hero-2-t.webp" alt="" loading="lazy"><span>Plante la pepinieră</span></button><button aria-label="Piscină și grădină"><img src="img/hero-3-t.webp" alt="" loading="lazy"><span>Piscină și grădină</span></button><button aria-label="Grădină amenajată"><img src="img/hero-4-t.webp" alt="" loading="lazy"><span>Plante la pepinieră</span></button></div></div></div>
