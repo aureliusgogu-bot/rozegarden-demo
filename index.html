@@ -245,7 +245,7 @@ $('form').onsubmit=e=>{e.preventDefault();const v=new FormData(e.target);const n
 (()=>{const API='https://rozegarden.ro/wp-json/wc/store/v1/products?per_page=100&page=';
 const $=x=>document.querySelector(x),G=[['Plante',155,[[94,'Arbori'],[51,'Arbuști'],[39,'Arbuști mereu verzi'],[45,'Conifere'],[152,'Ierburi'],[117,'Palmieri'],[64,'Alte plante']]],['Ghivece',158,[]],['Irigații și echipamente',170,[[173,'Programatoare'],[165,'Duze spray'],[166,'Accesorii aspersoare'],[160,'Electrovane'],[169,'Cămine']]]];
 let all=[],cat=155,q='',N=24,n=N;
-const txt=h=>new DOMParser().parseFromString(h||'','text/html').body.textContent.replace(/\s+/g,' ').trim();
+const txt=h=>new DOMParser().parseFromString((h||'').replace(/<[^>]*>/g,' '),'text/html').body.textContent.replace(/\s+/g,' ').trim();
 const price=p=>+p.prices.price?(p.prices.price/10**p.prices.currency_minor_unit).toLocaleString('ro-RO')+' lei':'Preț la cerere';
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const has=(p,c)=>{const g=G.find(g=>g[1]===c),ids=g?[c,...g[2].map(s=>s[0])]:[c];return p.categories.some(k=>ids.includes(k.id))};
